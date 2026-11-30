@@ -101,3 +101,5 @@ The Agile documentation suite is organized across the following documents:
 | **Internship Mentor** | Task assignment, review of deliverables, sprint guidance, and technical obstacle escalation. Mentor contact: Subramanyam. |
 | **Product Owner (Mentor / Team)** | User story requirement validation and acceptance of each sprint increment. |
 | **Scrum Master (rotating)** | Sprint ceremony facilitation, tracking of stories done, impediment removal, and keeping the Excel sheets and these documents up to date. |
+
+Developed through an iterative Agile process, with continuous improvements based on testing, feedback, and sprint reviews.
