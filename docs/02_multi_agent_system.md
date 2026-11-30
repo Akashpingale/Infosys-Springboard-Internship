@@ -58,6 +58,21 @@ In our project:
 7. **MVP Recommendation:** The MVP Recommendation Agent proposes essential product features and practical ways to test the startup idea.
 8. **Report Generation:** The Report Generation Agent combines the findings from all agents into a structured startup validation report.
 9. **Final Report Display:** The backend returns the report to the user interface, where the user can review the findings and recommendations.
+## 5.1 Agent Coordination and Data Flow
+
+The Python backend acts as the central coordinator of the multi-agent system. It manages the execution flow, passes relevant information to the agents, and combines their outputs.
+
+**Key Responsibilities:**
+
+- **Input Handling:** Receives and validates the startup idea submitted by the user.
+- **Task Coordination:** Invokes the required agents and provides relevant input for analysis.
+- **Information Sharing:** Makes the outputs of agents available for further analysis.
+- **Result Integration:** Collects the analysis results and passes them to the Report Generation Agent.
+- **Final Response:** Returns the generated startup validation report to the user interface.
+
+**Proposed Agent Workflow:**
+
+Startup Idea Submission → Backend Orchestrator → Web Search Agent → Market Analysis Agent → Competitor Analysis Agent → SWOT and Risk Analysis Agent → MVP Recommendation Agent → Report Generation Agent → Final Report
 
 ## 6. Roles and Responsibilities of AI Agents
 
