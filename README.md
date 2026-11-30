@@ -872,3 +872,4 @@ Everything below is **to be planned** for later milestones:
 ## License
 
 MIT. See [LICENSE](LICENSE).
+Project maintained and updated as part of the Infosys Springboard Internship.
