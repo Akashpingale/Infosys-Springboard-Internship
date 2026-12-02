@@ -25,7 +25,7 @@ retired. See [Two interfaces](#two-interfaces).
 ## Multi-agent architecture
 
 Solid arrows are implemented. Dotted arrows are secondary calls (the targeted searches) or planned
-for later milestones. The two Milestone 2 agents run when the client asks for them with
+for later milestones. The two Milestone 2 agent's run when the client asks for them with
 `include_analysis=true`, which the UI always does. The three Milestone 3 agents run after them when
 a React run asks for strategy (`include_strategy`), or later on a saved run, and make no web search.
 
